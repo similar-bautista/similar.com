@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jorge Bautista · Ingeniero en Sistemas y Emprendedor</title>
+<meta name="description" content="Jorge Bautista: ingeniero en sistemas, especialista en Industria 4.0 y emprendedor. Diseño y desarrollo de sitios web, soluciones digitales y presencia en Internet para empresas y marcas.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#07070a">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Jorge Bautista · Ingeniero en Sistemas y Emprendedor">
+<meta property="og:description" content="Sitios web, experiencias digitales y soluciones tecnológicas para empresas y marcas.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jorge Bautista","jobTitle":"Ingeniero en Sistemas","email":"mailto:jorgebau.bak@gmail.com","knowsAbout":["Industria 4.0","Desarrollo web","Diseño UI/UX","Transformación digital"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07070a;--bg2:#0e0e13;--ink:#f1ede4;--mute:#9a968c;--gold:#d4af6a;--gold2:#f0d99a;--line:rgba(212,175,106,.22);
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);overflow-x:hidden}
+canvas#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.glow{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px circle at var(--x,50%) var(--y,30%),rgba(212,175,106,.13),transparent 70%)}
+main,header,footer{position:relative;z-index:1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
+nav .logo{font:600 1.5rem var(--serif);letter-spacing:.02em;color:var(--gold2);text-decoration:none}
+nav a.cta{color:var(--ink);text-decoration:none;font-size:.95rem;border:1px solid var(--line);padding:10px 20px;border-radius:999px;transition:background .25s,border-color .25s}
+nav a.cta:hover,nav a.cta:focus-visible{background:rgba(212,175,106,.12);border-color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.hero{min-height:calc(100svh - 96px);display:flex;flex-direction:column;justify-content:center;padding:48px 0 72px}
+.roles{color:var(--mute);font-size:1rem;margin:0 0 28px;letter-spacing:.04em}
+h1{font:500 clamp(3.4rem,11vw,8.5rem)/.92 var(--serif);margin:0 0 36px;letter-spacing:-.02em;background:linear-gradient(100deg,var(--ink) 30%,var(--gold2) 60%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font:500 clamp(1.35rem,2.6vw,2rem)/1.3 var(--serif);max-width:26ch;margin:0 0 40px;color:var(--ink)}
+.lead b{color:var(--gold2);font-weight:600}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.98rem;transition:transform .25s,box-shadow .25s}
+.btn.gold{background:linear-gradient(120deg,var(--gold2),var(--gold));color:#1a1407}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 10px 36px rgba(212,175,106,.3)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--gold)}
+.band{border-block:1px solid var(--line);background:linear-gradient(180deg,rgba(14,14,19,.8),rgba(7,7,10,.8));backdrop-filter:blur(8px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr)}
+.stat{padding:56px 28px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat strong{display:block;font:500 clamp(3rem,6vw,5rem)/1 var(--serif);color:var(--gold2)}
+.stat span{color:var(--mute);font-size:.98rem}
+.always{padding:96px 0}
+.always h2,.collab h2,.contact h2{font:500 clamp(2.2rem,5vw,3.8rem)/1.05 var(--serif);margin:0 0 24px;letter-spacing:-.01em}
+.always p{max-width:62ch;color:var(--mute);margin:0 0 16px}
+.clock{display:flex;gap:6px;margin-top:36px;flex-wrap:wrap}
+.clock i{width:22px;height:34px;border:1px solid var(--line);border-radius:4px;background:rgba(212,175,106,.18);animation:pulse 3.6s ease-in-out infinite}
+@keyframes pulse{50%{background:rgba(212,175,106,.04)}}
+.collab{padding:48px 0 104px}
+.collab p.sub{color:var(--mute);max-width:58ch;margin:0 0 44px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cell{background:var(--bg2);padding:44px 28px;min-height:150px;display:flex;flex-direction:column;justify-content:center;transition:background .3s}
+.cell:hover{background:#15151c}
+.cell b{font:600 1.7rem var(--serif);color:var(--ink)}
+.cell small{color:var(--mute);font-size:.88rem}
+.contact{padding:104px 0;border-top:1px solid var(--line);text-align:center}
+.contact p{color:var(--mute);max-width:46ch;margin:0 auto 34px}
+.contact a.mail{display:inline-block;font:500 clamp(1.4rem,4.6vw,2.6rem) var(--serif);color:var(--gold2);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:6px;overflow-wrap:anywhere}
+footer{padding:28px 0 40px;color:var(--mute);font-size:.88rem;text-align:center;border-top:1px solid var(--line)}
+.nav-r{display:flex;align-items:center;gap:12px}.lang{font:600 .85rem var(--sans);letter-spacing:.06em;color:var(--gold2);background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .25s,border-color .25s}.lang:hover{background:rgba(212,175,106,.12);border-color:var(--gold)}
+.nav-links{display:flex;gap:28px}.nav-links a{color:var(--mute);text-decoration:none;font-size:.95rem;transition:color .25s}.nav-links a:hover{color:var(--gold2)}
+.sec{padding:96px 0 24px}.sec h2{font:500 clamp(2.2rem,5vw,3.8rem)/1.05 var(--serif);margin:0 0 20px;letter-spacing:-.01em}.sec p.sub{color:var(--mute);max-width:60ch;margin:0 0 48px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 22px 50px rgba(0,0,0,.5),0 0 0 1px rgba(212,175,106,.15)}
+.thumb{aspect-ratio:16/10;overflow:hidden;background:repeating-linear-gradient(135deg,#12121a 0 14px,#0e0e13 14px 28px);display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:.9rem}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card:hover .thumb img{transform:scale(1.06)}
+.cbody{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.cbody h3{font:600 1.7rem/1.1 var(--serif);margin:0}.cbody p{margin:0;color:var(--mute);font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:.8rem;padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold2)}
+.cact{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;padding-top:6px}
+.sm{padding:10px 18px;font-size:.9rem;border-radius:999px;font:600 .9rem var(--sans);cursor:pointer;text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--ink);transition:border-color .25s,background .25s}
+.sm:hover{border-color:var(--gold);background:rgba(212,175,106,.1)}.sm.main{background:linear-gradient(120deg,var(--gold2),var(--gold));color:#1a1407;border-color:transparent}.sm[aria-disabled=true]{opacity:.45;pointer-events:none}
+dialog{max-width:640px;width:calc(100% - 32px);background:var(--bg2);color:var(--ink);border:1px solid var(--gold);border-radius:20px;padding:0}dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(6px)}
+.dbody{padding:32px;display:flex;flex-direction:column;gap:16px}.dbody h3{font:600 2.2rem/1.05 var(--serif);margin:0}.dbody p,.dbody li{color:var(--mute);margin:0}.dbody ul{padding-left:20px;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.svc{background:var(--bg2);padding:36px 28px;transition:background .3s}.svc:hover{background:#15151c}.svc svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.5;margin-bottom:18px}.svc h3{font:600 1.5rem/1.15 var(--serif);margin:0 0 10px}.svc p{margin:0;color:var(--mute);font-size:.95rem}
+.philo{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}.philo blockquote{margin:0;font:500 clamp(1.6rem,3vw,2.4rem)/1.25 var(--serif);color:var(--gold2);border-left:2px solid var(--gold);padding-left:28px}.philo p{color:var(--mute);margin:0 0 16px}
+.cform{max-width:560px;margin:44px auto 0;text-align:left;display:grid;gap:18px}.cform label{display:grid;gap:8px;font-size:.92rem;color:var(--mute)}
+.cform input,.cform textarea{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;width:100%}.cform input:focus,.cform textarea:focus{outline:2px solid var(--gold2);outline-offset:2px;border-color:var(--gold)}
+.cform .btn{border:0;cursor:pointer;font-family:inherit}.status{min-height:1.5em;color:var(--gold2);font-size:.95rem;margin:0;text-align:center}
+.channels{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+@media(max-width:900px){.projects,.services{grid-template-columns:1fr 1fr}.philo{grid-template-columns:1fr;gap:32px}.nav-links{display:none}}
+@media(max-width:560px){.projects,.services{grid-template-columns:1fr}}
+@media(max-width:760px){.stats{grid-template-columns:1fr}.stat{border-left:0;border-top:1px solid var(--line);padding:36px 0}.stat:first-child{border-top:0}.grid{grid-template-columns:1fr 1fr}.cell{padding:32px 20px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hero>*{animation:in .9s cubic-bezier(.2,.7,.2,1) both}.hero>:nth-child(2){animation-delay:.12s}.hero>:nth-child(3){animation-delay:.24s}.hero>:nth-child(4){animation-delay:.36s}
+@keyframes in{from{opacity:0;transform:translateY(22px)}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas><div class="glow" aria-hidden="true"></div>
+<header><div class="wrap"><nav><a class="logo" href="#inicio">JB</a><div class="nav-links"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#enfoque">Enfoque</a></div><div class="nav-r"><button class="lang" id="lang" type="button" aria-label="Cambiar idioma / Switch language">EN</button><a class="cta" href="#contacto">Colaboremos</a></div></nav></div></header>
+<main id="inicio">
+<section class="wrap hero">
+<p class="roles">Ingeniero en Sistemas · Especialista en Industria 4.0 · Emprendedor</p>
+<h1>Jorge<br>Bautista</h1>
+<p class="lead"><b>+1,000 personas satisfechas</b> y nuevas personas que continúan confiando en nuestros servicios.</p>
+<div class="btns"><a class="btn gold" href="#contacto">Trabajemos juntos</a><a class="btn ghost" href="#presencia">Ver mi presencia</a></div>
+</section>
+<section class="band" id="presencia"><div class="wrap stats">
+<div class="stat"><strong>+1,000</strong><span>personas satisfechas con nuestros servicios</span></div>
+<div class="stat"><strong>24/7</strong><span>marca disponible todo el día, todos los días</span></div>
+<div class="stat"><strong>Global</strong><span>accesible desde cualquier país, sin límites geográficos</span></div>
+</div></section>
+<section class="wrap always">
+<h2>Una marca que no cierra.</h2>
+<p>Una marca en Internet trabaja mientras duermes. Cualquier persona, en cualquier parte del mundo y a cualquier hora, puede encontrarme, conocer mi trabajo y contactarme.</p>
+<p>Esa presencia permanente da visibilidad constante, llega a nuevas audiencias y acelera que más personas me conozcan.</p>
+<div class="clock" aria-hidden="true"></div>
+</section>
+<section class="wrap sec" id="proyectos">
+<h2>Trabajos seleccionados</h2>
+<p class="sub">Seis sitios web desarrollados para negocios reales. Cada uno nació de un objetivo concreto: que el negocio se vea mejor y venda más.</p>
+<div class="projects" id="projects"></div>
+</section>
+<dialog id="dlg" aria-labelledby="dtitle"><div class="dbody" id="dbody"></div></dialog>
+<section class="wrap sec" id="servicios">
+<h2>Servicios y soluciones tecnológicas</h2>
+<p class="sub">Ayudo a empresas, emprendedores y marcas a fortalecer su presencia digital con soluciones pensadas para generar confianza y resultados.</p>
+<div class="services">
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg><h3>Desarrollo y diseño web</h3><p>Páginas rápidas, claras y construidas a la medida de tu negocio.</p></div>
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6"/></svg><h3>Sitios web empresariales</h3><p>Una sede digital profesional que presenta tu empresa con credibilidad.</p></div>
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg><h3>Experiencias digitales UI/UX</h3><p>Interfaces intuitivas que guían a tus clientes hacia la acción.</p></div>
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><h3>Soluciones tecnológicas para negocios</h3><p>Tecnología aplicada a resolver los problemas reales de tu operación.</p></div>
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><h3>Presencia y posicionamiento digital</h3><p>Visibilidad en buscadores y canales digitales para que te encuentren.</p></div>
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/></svg><h3>Automatización y optimización</h3><p>Procesos digitales más ágiles que ahorran tiempo y reducen errores.</p></div>
+</div></section>
+<section class="wrap sec" id="enfoque"><div class="philo">
+<blockquote>No construyo solo páginas web. Construyo soluciones digitales que dan visibilidad, proyectan confianza y conectan a los negocios con sus clientes.</blockquote>
+<div><h2>Mi enfoque</h2><p>Creo que la tecnología es una herramienta para que las personas y los negocios crezcan, no un fin en sí misma. Mi formación en sistemas y en Industria 4.0 me permite mirar cada proyecto como un sistema completo: objetivo, usuario y resultado.</p><p>Como emprendedor entiendo lo que está en juego: cada sitio debe ayudar a vender, a generar confianza y a estar disponible para quien lo busque, a cualquier hora.</p></div>
+</div></section>
+<section class="wrap collab">
+<h2>Ecosistemas que impulsan mi trabajo</h2>
+<p class="sub">Plataformas y tecnologías que sigo, uso y que representan mi visión: ingeniería de sistemas aplicada a la industria conectada.</p>
+<div class="grid">
+<div class="cell"><b>Google Cloud</b><small>Nube e inteligencia artificial</small></div>
+<div class="cell"><b>Amazon Web Services</b><small>Infraestructura escalable</small></div>
+<div class="cell"><b>Microsoft Azure</b><small>Plataforma empresarial</small></div>
+<div class="cell"><b>NVIDIA</b><small>Computación acelerada</small></div>
+<div class="cell"><b>Siemens</b><small>Automatización industrial</small></div>
+<div class="cell"><b>GitHub</b><small>Desarrollo colaborativo</small></div>
+</div>
+</section>
+<section class="contact" id="contacto"><div class="wrap">
+<h2>Conversemos sobre tu próximo proyecto.</h2>
+<p>Cuéntame tu idea. Estoy abierto a nuevos proyectos, colaboraciones y alianzas con empresas, marcas y emprendedores.</p>
+<a class="mail" href="mailto:jorgebau.bak@gmail.com">jorgebau.bak@gmail.com</a>
+<div class="channels" id="channels"></div>
+<form class="cform" id="cform" novalidate>
+<label>Nombre<input name="nombre" autocomplete="name" required></label>
+<label>Correo electrónico<input name="correo" type="email" autocomplete="email" required></label>
+<label>Mensaje<textarea name="mensaje" rows="5" required></textarea></label>
+<button class="btn gold" type="submit">Enviar mensaje</button>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Jorge Bautista. Todos los derechos reservados.</div></footer>
+<script>
+(function(){
+var c=document.getElementById('bg'),x=c.getContext('2d'),g=document.querySelector('.glow'),W,H,P=[],m={x:-999,y:-999},D=Math.min(devicePixelRatio||1,2);
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0);
+var n=Math.round(Math.min(110,W*H/14000));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25})}
+function frame(){x.clearRect(0,0,W,H);
+for(var i=0;i<P.length;i++){var p=P[i],dx=p.x-m.x,dy=p.y-m.y,d=Math.hypot(dx,dy);
+if(d<160&&d>0){p.x+=dx/d*(160-d)*.02;p.y+=dy/d*(160-d)*.02}
+if(!reduce){p.x+=p.vx;p.y+=p.vy}
+if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;
+x.fillStyle='rgba(212,175,106,.7)';x.beginPath();x.arc(p.x,p.y,1.3,0,6.283);x.fill();
+for(var j=i+1;j<P.length;j++){var q=P[j],l=Math.hypot(p.x-q.x,p.y-q.y);
+if(l<130){x.strokeStyle='rgba(212,175,106,'+(.16*(1-l/130))+')';x.lineWidth=.6;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
+var ml=Math.hypot(p.x-m.x,p.y-m.y);
+if(ml<190){x.strokeStyle='rgba(240,217,154,'+(.4*(1-ml/190))+')';x.lineWidth=.8;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(m.x,m.y);x.stroke()}}
+requestAnimationFrame(frame)}
+addEventListener('pointermove',function(e){m.x=e.clientX;m.y=e.clientY;g.style.setProperty('--x',m.x+'px');g.style.setProperty('--y',m.y+'px')},{passive:true});
+addEventListener('pointerleave',function(){m.x=m.y=-999});
+addEventListener('resize',size);size();frame();
+var k=document.querySelector('.clock');for(var h=0;h<24;h++){var e=document.createElement('i');e.style.animationDelay=(h*.15)+'s';k.appendChild(e)}
+})();
+</script>
+<script>
+/* ====== ADMINISTRA TU SITIO AQUÍ ====== */
+var CONFIG={email:'jorgebau.bak@gmail.com',whatsapp:'',social:[]};
+/* whatsapp: número con código de país, ej. '50300000000'. social: [{label:'LinkedIn',url:'https://...'}] */
+var PROJECTS=[
+{name:'Construcción y Remodelaciones',summary:'Sitio web para un negocio de construcción y remodelaciones en general.',details:'',tech:[],features:[],image:'',url:''},
+{name:'Salón de Belleza',summary:'Sitio web para una sala de belleza.',details:'',tech:[],features:[],image:'',url:''},
+{name:'Reparación y Venta de Pantallas',summary:'Sitio web para un negocio de reparación de teléfonos y venta de pantallas.',details:'',tech:[],features:[],image:'',url:''},
+{name:'Remodelación de Casas y Baños',summary:'Sitio web para un negocio de remodelación de casas y baños.',details:'',tech:[],features:[],image:'',url:''},
+{name:'Barbería',summary:'Sitio web para una barbería.',details:'',tech:[],features:[],image:'',url:''},
+{name:'Comercio Electrónico',summary:'Sitio web de tienda en línea (comercio electrónico).',details:'',tech:[],features:[],image:'',url:''}
+];
+/* image: URL o imagen incrustada (reemplaza la ilustración); url: enlace al sitio en funcionamiento; tech y features: listas de texto */
+function A(b){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'><defs><radialGradient id='g' cx='50%' cy='40%' r='70%'><stop offset='0' stop-color='#1f1a10'/><stop offset='1' stop-color='#0e0e13'/></radialGradient></defs><rect width='640' height='400' fill='url(#g)'/><g fill='none' stroke='#d4af6a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'>${b}</g></svg>`)}
+var ART=[
+A(`<path d='M60 330H580M120 330V170H230V330M260 330V110H360V330M470 330V80M400 80H580M550 80V150M540 150H560V170H540ZM150 210H200M150 250H200M150 290H200M290 150H330M290 190H330M290 230H330M290 270H330M470 120L420 80M470 120L520 80'/>`),
+A(`<circle cx='250' cy='290' r='34'/><circle cx='390' cy='290' r='34'/><path d='M270 262L420 90M370 262L220 90M480 90V150M450 120H510M170 130V170M150 150H190'/>`),
+A(`<rect x='240' y='60' width='160' height='280' rx='26'/><rect x='256' y='90' width='128' height='220' rx='8'/><path d='M300 75H340M256 130L300 190L276 240L340 310M300 190L384 170M320 325H320.1'/>`),
+A(`<path d='M170 190L320 80L470 190M200 170V330H440V170M240 260H400M250 260V290Q250 305 270 305H370Q390 305 390 290V260M320 230V212H348M348 212V224'/>`),
+A(`<rect x='290' y='80' width='60' height='240' rx='12'/><path d='M290 140L350 110M290 190L350 160M290 240L350 210M290 290L350 260M270 80H370M270 320H370M470 110V170M440 140H500M170 230V270M150 250H190'/>`),
+A(`<path d='M160 120H220L260 270H460L500 160H235'/><circle cx='290' cy='315' r='16'/><circle cx='440' cy='315' r='16'/><path d='M300 200H450M310 235H440'/>`)
+];
+(function(){
+function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+var box=document.getElementById('projects'),dlg=document.getElementById('dlg'),db=document.getElementById('dbody');
+function visit(p,cls){var a=h('a','sm '+cls,'Visitar sitio');if(p.url){a.href=p.url;a.target='_blank';a.rel='noopener noreferrer'}else{a.setAttribute('aria-disabled','true');a.textContent='Enlace pendiente'}return a}
+function open(p,i){db.textContent='';var t=h('h3','',p.name||'Proyecto '+(i+1));t.id='dtitle';db.appendChild(t);
+db.appendChild(h('p','',p.details||p.summary||'Descripción completa pendiente.'));
+if(p.features.length){var u=h('ul');p.features.forEach(function(f){u.appendChild(h('li','',f))});db.appendChild(u)}
+if(p.tech.length){var g=h('div','tags');p.tech.forEach(function(s){g.appendChild(h('span','',s))});db.appendChild(g)}
+var a=h('div','cact');a.appendChild(visit(p,'main'));var c=h('button','sm','Cerrar');c.type='button';c.onclick=function(){dlg.close()};a.appendChild(c);db.appendChild(a);dlg.showModal()}
+PROJECTS.forEach(function(p,i){var c=h('article','card'),th=h('div','thumb'),b=h('div','cbody');
+var src=p.image||ART[i];if(src){var im=new Image();im.src=src;im.alt=(p.image?'Captura de ':'Ilustración de ')+(p.name||'proyecto '+(i+1));im.loading='lazy';im.decoding='async';th.appendChild(im)}else th.textContent='Captura pendiente';
+b.appendChild(h('h3','',p.name||'Proyecto '+(i+1)));
+b.appendChild(h('p','',p.summary||'Descripción pendiente: negocio y propósito del sitio.'));
+if(p.tech.length){var g=h('div','tags');p.tech.forEach(function(s){g.appendChild(h('span','',s))});b.appendChild(g)}
+var a=h('div','cact');a.appendChild(visit(p,'main'));var m=h('button','sm','Ver más');m.type='button';m.onclick=function(){open(p,i)};a.appendChild(m);b.appendChild(a);
+c.appendChild(th);c.appendChild(b);box.appendChild(c)});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+var ch=document.getElementById('channels');
+if(CONFIG.whatsapp){var w=h('a','btn gold','Escribir por WhatsApp');w.href='https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'');w.target='_blank';w.rel='noopener noreferrer';ch.appendChild(w)}
+CONFIG.social.forEach(function(s){var a=h('a','btn ghost',s.label);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';ch.appendChild(a)});
+var f=document.getElementById('cform'),st=document.getElementById('status');
+f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f),n=(d.get('nombre')||'').trim(),c=(d.get('correo')||'').trim(),m=(d.get('mensaje')||'').trim();
+if(!n||!/^\S+@\S+\.\S+$/.test(c)||!m){st.textContent='Completa tu nombre, un correo válido y tu mensaje.';return}
+location.href='mailto:'+CONFIG.email+'?subject='+encodeURIComponent('Contacto desde tu portafolio: '+n)+'&body='+encodeURIComponent(m+'\n\n'+n+'\n'+c);
+st.textContent='Se abrió tu aplicación de correo con el mensaje listo para enviar.'});
+})();
+</script>
+<script>
+/* ====== IDIOMA ES / EN ====== */
+(function(){
+var D={
+'Proyectos':'Projects','Servicios':'Services','Enfoque':'Approach','Colaboremos':'Let’s collaborate',
+'Ingeniero en Sistemas · Especialista en Industria 4.0 · Emprendedor':'Systems Engineer · Industry 4.0 Specialist · Entrepreneur',
+'+1,000 personas satisfechas':'+1,000 satisfied people','y nuevas personas que continúan confiando en nuestros servicios.':'and new people who keep trusting our services.',
+'Trabajemos juntos':'Work with me','Ver mi presencia':'See my presence',
+'personas satisfechas con nuestros servicios':'people satisfied with our services','marca disponible todo el día, todos los días':'a brand available all day, every day','accesible desde cualquier país, sin límites geográficos':'accessible from any country, with no geographic limits',
+'Una marca que no cierra.':'A brand that never closes.',
+'Una marca en Internet trabaja mientras duermes. Cualquier persona, en cualquier parte del mundo y a cualquier hora, puede encontrarme, conocer mi trabajo y contactarme.':'A brand on the Internet works while you sleep. Anyone, anywhere in the world and at any hour, can find me, learn about my work and get in touch.',
+'Esa presencia permanente da visibilidad constante, llega a nuevas audiencias y acelera que más personas me conozcan.':'That permanent presence brings constant visibility, reaches new audiences and helps more people get to know me faster.',
+'Trabajos seleccionados':'Selected work','Seis sitios web desarrollados para negocios reales. Cada uno nació de un objetivo concreto: que el negocio se vea mejor y venda más.':'Six websites built for real businesses. Each one started from a concrete goal: to make the business look better and sell more.',
+'Servicios y soluciones tecnológicas':'Services and technology solutions','Ayudo a empresas, emprendedores y marcas a fortalecer su presencia digital con soluciones pensadas para generar confianza y resultados.':'I help companies, entrepreneurs and brands strengthen their digital presence with solutions designed to build trust and deliver results.',
+'Desarrollo y diseño web':'Web design and development','Páginas rápidas, claras y construidas a la medida de tu negocio.':'Fast, clear pages built to fit your business.',
+'Sitios web empresariales':'Corporate websites','Una sede digital profesional que presenta tu empresa con credibilidad.':'A professional digital headquarters that presents your company with credibility.',
+'Experiencias digitales UI/UX':'UI/UX digital experiences','Interfaces intuitivas que guían a tus clientes hacia la acción.':'Intuitive interfaces that guide your customers toward action.',
+'Soluciones tecnológicas para negocios':'Technology solutions for business','Tecnología aplicada a resolver los problemas reales de tu operación.':'Technology applied to solving the real problems in your operation.',
+'Presencia y posicionamiento digital':'Digital presence and positioning','Visibilidad en buscadores y canales digitales para que te encuentren.':'Visibility on search engines and digital channels so people can find you.',
+'Automatización y optimización':'Automation and optimization','Procesos digitales más ágiles que ahorran tiempo y reducen errores.':'Leaner digital processes that save time and reduce errors.',
+'No construyo solo páginas web. Construyo soluciones digitales que dan visibilidad, proyectan confianza y conectan a los negocios con sus clientes.':'I don’t just build web pages. I build digital solutions that give businesses visibility, project trust and connect them with their customers.',
+'Mi enfoque':'My approach',
+'Creo que la tecnología es una herramienta para que las personas y los negocios crezcan, no un fin en sí misma. Mi formación en sistemas y en Industria 4.0 me permite mirar cada proyecto como un sistema completo: objetivo, usuario y resultado.':'I believe technology is a tool for people and businesses to grow, not an end in itself. My background in systems and Industry 4.0 lets me see each project as a complete system: goal, user and result.',
+'Como emprendedor entiendo lo que está en juego: cada sitio debe ayudar a vender, a generar confianza y a estar disponible para quien lo busque, a cualquier hora.':'As an entrepreneur I understand what is at stake: every site must help sell, build trust and be available to anyone looking for it, at any hour.',
+'Ecosistemas que impulsan mi trabajo':'Ecosystems that drive my work','Plataformas y tecnologías que sigo, uso y que representan mi visión: ingeniería de sistemas aplicada a la industria conectada.':'Platforms and technologies I follow and use, and that represent my vision: systems engineering applied to connected industry.',
+'Nube e inteligencia artificial':'Cloud and artificial intelligence','Infraestructura escalable':'Scalable infrastructure','Plataforma empresarial':'Enterprise platform','Computación acelerada':'Accelerated computing','Automatización industrial':'Industrial automation','Desarrollo colaborativo':'Collaborative development',
+'Conversemos sobre tu próximo proyecto.':'Let’s talk about your next project.','Cuéntame tu idea. Estoy abierto a nuevos proyectos, colaboraciones y alianzas con empresas, marcas y emprendedores.':'Tell me your idea. I’m open to new projects, collaborations and partnerships with companies, brands and entrepreneurs.',
+'Nombre':'Name','Correo electrónico':'Email','Mensaje':'Message','Enviar mensaje':'Send message',
+'Completa tu nombre, un correo válido y tu mensaje.':'Please enter your name, a valid email and your message.','Se abrió tu aplicación de correo con el mensaje listo para enviar.':'Your email app opened with the message ready to send.',
+'© 2026 Jorge Bautista. Todos los derechos reservados.':'© 2026 Jorge Bautista. All rights reserved.',
+'Construcción y Remodelaciones':'Construction & Remodeling','Sitio web para un negocio de construcción y remodelaciones en general.':'Website for a general construction and remodeling business.',
+'Salón de Belleza':'Beauty Salon','Sitio web para una sala de belleza.':'Website for a beauty salon.',
+'Reparación y Venta de Pantallas':'Phone Screen Repair & Sales','Sitio web para un negocio de reparación de teléfonos y venta de pantallas.':'Website for a phone repair business that also sells screens.',
+'Remodelación de Casas y Baños':'Home & Bathroom Remodeling','Sitio web para un negocio de remodelación de casas y baños.':'Website for a home and bathroom remodeling business.',
+'Barbería':'Barber Shop','Sitio web para una barbería.':'Website for a barber shop.',
+'Comercio Electrónico':'E-commerce','Sitio web de tienda en línea (comercio electrónico).':'Online store website (e-commerce).',
+'Visitar sitio':'Visit site','Enlace pendiente':'Link coming soon','Ver más':'View more','Cerrar':'Close','Captura pendiente':'Screenshot coming soon','Descripción completa pendiente.':'Full description coming soon.','Descripción pendiente: negocio y propósito del sitio.':'Description coming soon: business and purpose of the site.'
+};
+var L='es',btn=document.getElementById('lang'),T0=document.title,M=document.querySelector('meta[name=description]'),M0=M.content;
+var T1='Jorge Bautista · Systems Engineer & Entrepreneur',M1='Jorge Bautista: systems engineer, Industry 4.0 specialist and entrepreneur. Website design and development, digital solutions and Internet presence for companies and brands.';
+function set(n){var v=n.nodeValue,t=v.trim();if(!t)return;if(n.__es===undefined){if(D[t]===undefined)return;n.__es=t}
+var m=v.match(/^(\s*)[\s\S]*?(\s*)$/);n.nodeValue=m[1]+(L==='en'?D[n.__es]:n.__es)+m[2]}
+function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),n,a=[];while(n=w.nextNode())a.push(n);a.forEach(set)}
+var obs=new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(a){if(a.nodeType===3)set(a);else if(a.nodeType===1)walk(a)})});obs.takeRecords()});
+obs.observe(document.body,{childList:true,subtree:true});
+function apply(l){L=l;document.documentElement.lang=l;document.title=l==='en'?T1:T0;M.content=l==='en'?M1:M0;btn.textContent=l==='en'?'ES':'EN';walk(document.body);obs.takeRecords();try{localStorage.setItem('lang',l)}catch(e){}}
+btn.addEventListener('click',function(){apply(L==='es'?'en':'es')});
+var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+if(!s)s=(navigator.language||'es').slice(0,2)==='en'?'en':'es';
+if(s==='en')apply('en');
+})();
+</script>
+</body>
+</html>
+
