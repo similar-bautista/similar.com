@@ -64,7 +64,31 @@ h1{font:500 clamp(3.4rem,11vw,8.5rem)/.92 var(--serif);margin:0 0 36px;letter-sp
 .contact p{color:var(--mute);max-width:46ch;margin:0 auto 34px}
 .contact a.mail{display:inline-block;font:500 clamp(1.4rem,4.6vw,2.6rem) var(--serif);color:var(--gold2);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:6px;overflow-wrap:anywhere}
 footer{padding:28px 0 40px;color:var(--mute);font-size:.88rem;text-align:center;border-top:1px solid var(--line)}
-.nav-r{display:flex;align-items:center;gap:12px}.lang{font:600 .85rem var(--sans);letter-spacing:.06em;color:var(--gold2);background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .25s,border-color .25s}.lang:hover{background:rgba(212,175,106,.12);border-color:var(--gold)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}.hero h1{font-size:clamp(3.2rem,8.2vw,7rem)}
+.hero-r canvas{display:block;width:100%;max-width:560px;aspect-ratio:1;margin-left:auto}
+.typed{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.tcard{border:1px solid var(--line);border-radius:16px;padding:22px;background:linear-gradient(160deg,rgba(14,14,19,.85),rgba(7,7,10,.6));backdrop-filter:blur(6px)}
+.tcard small{display:block;color:var(--gold);font-size:.9rem;font-weight:600;margin-bottom:10px}.tcard p{margin:0;min-height:5.4em;font-size:1rem}
+.cur::after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--gold2);margin-left:2px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.cell{position:relative;overflow:hidden}.cell svg{width:38px;height:38px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}.cell svg path{stroke-dasharray:100;stroke-dashoffset:0}
+.cell.on,.cell:hover{background:#1a1710}.cell.on b{color:var(--gold2)}.cell.on svg path,.cell:hover svg path{animation:draw 1.1s ease both}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.cell::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,transparent 30%,rgba(240,217,154,.16) 50%,transparent 70%);transform:translateX(-100%)}.cell.on::after{animation:sweep 1.1s ease}@keyframes sweep{to{transform:translateX(100%)}}
+.flow{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.fcol{display:grid;gap:12px}.fcol h3{font:600 1.3rem var(--serif);margin:0 0 6px;color:var(--gold2)}
+.fnode{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--bg2);transition:border-color .3s,transform .3s}.fnode:hover{border-color:var(--gold);transform:translateX(4px)}
+.fmid{display:flex;align-items:center}.ln{display:block;width:56px;height:2px;background:linear-gradient(90deg,transparent,var(--gold2),transparent) 0 0/200% 100%;animation:flow 1.8s linear infinite}@keyframes flow{to{background-position:-200% 0}}
+.fcore{border:1px solid var(--gold);border-radius:18px;padding:26px 22px;text-align:center;background:radial-gradient(circle at 50% 0,rgba(212,175,106,.18),rgba(14,14,19,.9));box-shadow:0 0 50px rgba(212,175,106,.15)}.fcore b{display:block;font:600 1.5rem var(--serif);margin-bottom:6px}.fcore span{color:var(--mute);font-size:.9rem}
+@media(max-width:900px){.hero-grid,.typed,.flow{grid-template-columns:1fr}.hero-r canvas{max-width:380px;margin:0 auto}.fmid{flex-direction:column;margin:14px 0}.ln{width:2px;height:40px;background:linear-gradient(180deg,transparent,var(--gold2),transparent) 0 0/100% 200%;animation:flowv 1.8s linear infinite}@keyframes flowv{to{background-position:0 -200%}}}
+.nav-r{display:flex;align-items:center}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.fab .lang{background:rgba(14,14,19,.92);backdrop-filter:blur(8px);padding:12px 16px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.wa{width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .25s}.wa:hover{transform:scale(1.08)}.wa svg{width:32px;height:32px}
+.proc{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.step{border-top:1px solid var(--gold);padding-top:22px}.step h3{font:600 1.6rem/1.15 var(--serif);margin:0 0 10px}.step p{margin:0;color:var(--mute)}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}.faq summary{cursor:pointer;font:600 1.35rem/1.3 var(--serif);list-style:none;display:flex;justify-content:space-between;gap:16px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:'+';color:var(--gold);font-size:1.6rem;line-height:1}.faq details[open] summary::after{content:'–'}.faq p{color:var(--mute);margin:12px 0 0;max-width:62ch}
+.chips{margin-top:24px}
+.cform select{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;width:100%}.cform select:focus{outline:2px solid var(--gold2);outline-offset:2px}
+.cact2{display:flex;gap:12px;flex-wrap:wrap}.cform .btn.ghost{border:1px solid var(--line);background:transparent;color:var(--ink)}
+@media(max-width:900px){.proc{grid-template-columns:1fr}}
+@media(max-width:560px){.fab .lang{padding:10px 14px}.wa{width:54px;height:54px}}.lang{font:600 .85rem var(--sans);letter-spacing:.06em;color:var(--gold2);background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .25s,border-color .25s}.lang:hover{background:rgba(212,175,106,.12);border-color:var(--gold)}
 .nav-links{display:flex;gap:28px}.nav-links a{color:var(--mute);text-decoration:none;font-size:.95rem;transition:color .25s}.nav-links a:hover{color:var(--gold2)}
 .sec{padding:96px 0 24px}.sec h2{font:500 clamp(2.2rem,5vw,3.8rem)/1.05 var(--serif);margin:0 0 20px;letter-spacing:-.01em}.sec p.sub{color:var(--mute);max-width:60ch;margin:0 0 48px}
 .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -98,14 +122,20 @@ dialog{max-width:640px;width:calc(100% - 32px);background:var(--bg2);color:var(-
 </style>
 </head>
 <body>
-<canvas id="bg" aria-hidden="true"></canvas><div class="glow" aria-hidden="true"></div>
-<header><div class="wrap"><nav><a class="logo" href="#inicio">JB</a><div class="nav-links"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#enfoque">Enfoque</a></div><div class="nav-r"><button class="lang" id="lang" type="button" aria-label="Cambiar idioma / Switch language">EN</button><a class="cta" href="#contacto">Colaboremos</a></div></nav></div></header>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="fab"><button class="lang" id="lang" type="button" aria-label="Cambiar idioma / Switch language">EN</button><a class="wa" id="wa" href="#contacto" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.1 14.4L2.5 21.5l4.7-1.2A9.5 9.5 0 1 0 12 2.5z"/><path fill="#fff" stroke="none" d="M8.7 7.6c.3-.5.7-.5 1-.4l.9 1.9c.1.3 0 .6-.3.9l-.5.6a5.6 5.6 0 0 0 2.5 2.5l.6-.6c.3-.3.6-.3.9-.2l1.9.9c.2.3.1.7-.4 1.2-.8.8-1.9 1-3 .6a8 8 0 0 1-4.4-4.1c-.5-1.2-.3-2.3.8-3.3z"/></svg></a></div><div class="glow" aria-hidden="true"></div>
+<header><div class="wrap"><nav><a class="logo" href="#inicio">JB</a><div class="nav-links"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#enfoque">Enfoque</a><a href="#proceso">Proceso</a><a href="#preguntas">Preguntas</a></div><div class="nav-r"><a class="cta" href="#contacto">Colaboremos</a></div></nav></div></header>
 <main id="inicio">
-<section class="wrap hero">
-<p class="roles">Ingeniero en Sistemas · Especialista en Industria 4.0 · Emprendedor</p>
+<section class="wrap hero"><div class="hero-grid"><div class="hero-l">
+
 <h1>Jorge<br>Bautista</h1>
 <p class="lead"><b>+1,000 personas satisfechas</b> y nuevas personas que continúan confiando en nuestros servicios.</p>
-<div class="btns"><a class="btn gold" href="#contacto">Trabajemos juntos</a><a class="btn ghost" href="#presencia">Ver mi presencia</a></div>
+<div class="btns"><a class="btn gold" href="#contacto">Trabajemos juntos</a><a class="btn ghost" href="#presencia">Ver mi presencia</a></div></div><div class="hero-r"><canvas id="orb" aria-hidden="true"></canvas></div></div>
+<div class="typed">
+<div class="tcard"><small>Sitios web</small><p data-es="Diseño y desarrollo sitios web premium que atraen clientes y proyectan confianza." data-en="I design and build premium websites that attract customers and project trust.">Diseño y desarrollo sitios web premium que atraen clientes y proyectan confianza.</p></div>
+<div class="tcard"><small>Soluciones digitales</small><p data-es="Creo soluciones digitales para que tu negocio gane visibilidad y se conecte con su audiencia." data-en="I create digital solutions that give your business visibility and connect it with its audience.">Creo soluciones digitales para que tu negocio gane visibilidad y se conecte con su audiencia.</p></div>
+<div class="tcard"><small>Presencia 24/7</small><p data-es="Tu marca disponible las 24 horas, los 7 días, desde cualquier parte del mundo." data-en="Your brand available 24 hours a day, 7 days a week, from anywhere in the world.">Tu marca disponible las 24 horas, los 7 días, desde cualquier parte del mundo.</p></div>
+</div>
 </section>
 <section class="band" id="presencia"><div class="wrap stats">
 <div class="stat"><strong>+1,000</strong><span>personas satisfechas con nuestros servicios</span></div>
@@ -135,9 +165,17 @@ dialog{max-width:640px;width:calc(100% - 32px);background:var(--bg2);color:var(-
 <div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><h3>Presencia y posicionamiento digital</h3><p>Visibilidad en buscadores y canales digitales para que te encuentren.</p></div>
 <div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/></svg><h3>Automatización y optimización</h3><p>Procesos digitales más ágiles que ahorran tiempo y reducen errores.</p></div>
 </div></section>
+<section class="wrap sec" id="como-funciona">
+<h2>Así funciona, en palabras simples</h2>
+<p class="sub">De lo que tu negocio necesita a soluciones claras.</p>
+<div class="flow">
+<div class="fcol"><h3>Tu negocio necesita</h3><div class="fnode">Más visibilidad</div><div class="fnode">Confianza</div><div class="fnode">Más clientes</div></div>
+<div class="fmid"><i class="ln"></i><div class="fcore"><b>Soluciones digitales</b><span>Diseño · Desarrollo · Presencia digital</span></div><i class="ln"></i></div>
+<div class="fcol"><h3>Lo que recibes</h3><div class="fnode">Sitio web profesional</div><div class="fnode">Experiencia UI/UX</div><div class="fnode">Presencia 24/7</div></div>
+</div></section>
 <section class="wrap sec" id="enfoque"><div class="philo">
 <blockquote>No construyo solo páginas web. Construyo soluciones digitales que dan visibilidad, proyectan confianza y conectan a los negocios con sus clientes.</blockquote>
-<div><h2>Mi enfoque</h2><p>Creo que la tecnología es una herramienta para que las personas y los negocios crezcan, no un fin en sí misma. Mi formación en sistemas y en Industria 4.0 me permite mirar cada proyecto como un sistema completo: objetivo, usuario y resultado.</p><p>Como emprendedor entiendo lo que está en juego: cada sitio debe ayudar a vender, a generar confianza y a estar disponible para quien lo busque, a cualquier hora.</p></div>
+<div><h2>Mi enfoque</h2><p>Creo que la tecnología es una herramienta para que las personas y los negocios crezcan, no un fin en sí misma. Mi formación en sistemas y en Industria 4.0 me permite mirar cada proyecto como un sistema completo: objetivo, usuario y resultado.</p><p>Como emprendedor entiendo lo que está en juego: cada sitio debe ayudar a vender, a generar confianza y a estar disponible para quien lo busque, a cualquier hora.</p><div class="tags chips"><span>Ingeniería de Sistemas</span><span>Industria 4.0</span><span>Diseño y desarrollo web</span><span>Emprendimiento</span></div></div>
 </div></section>
 <section class="wrap collab">
 <h2>Ecosistemas que impulsan mi trabajo</h2>
@@ -151,6 +189,20 @@ dialog{max-width:640px;width:calc(100% - 32px);background:var(--bg2);color:var(-
 <div class="cell"><b>GitHub</b><small>Desarrollo colaborativo</small></div>
 </div>
 </section>
+<section class="wrap sec" id="proceso">
+<h2>Un proceso simple y sin complicaciones</h2>
+<p class="sub">Así trabajamos, desde la primera conversación hasta la entrega.</p>
+<div class="proc">
+<div class="step"><h3>Conversamos</h3><p>Me cuentas tu negocio y qué necesitas lograr.</p></div>
+<div class="step"><h3>Diseñamos la solución</h3><p>Definimos juntos el alcance y lo que recibirás.</p></div>
+<div class="step"><h3>Construimos y publicamos</h3><p>Desarrollo y publico tu sitio o solución.</p></div>
+</div></section>
+<section class="wrap sec faq" id="preguntas">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué necesito para empezar?</summary><p>Solo la información básica de tu negocio: qué ofreces, tus datos de contacto y, si lo tienes, tu logo.</p></details>
+<details><summary>¿Trabajas con negocios de cualquier tipo?</summary><p>Sí. Mi portafolio incluye construcción, belleza, reparación de teléfonos, barbería y comercio electrónico.</p></details>
+<details><summary>¿Cómo puedo contactarte?</summary><p>Por WhatsApp, por correo o con el formulario de esta página.</p></details>
+</section>
 <section class="contact" id="contacto"><div class="wrap">
 <h2>Conversemos sobre tu próximo proyecto.</h2>
 <p>Cuéntame tu idea. Estoy abierto a nuevos proyectos, colaboraciones y alianzas con empresas, marcas y emprendedores.</p>
@@ -159,8 +211,9 @@ dialog{max-width:640px;width:calc(100% - 32px);background:var(--bg2);color:var(-
 <form class="cform" id="cform" novalidate>
 <label>Nombre<input name="nombre" autocomplete="name" required></label>
 <label>Correo electrónico<input name="correo" type="email" autocomplete="email" required></label>
+<label>Servicio de interés<select name="servicio"><option value="">Selecciona un servicio</option><option>Desarrollo y diseño web</option><option>Sitios web empresariales</option><option>Experiencias digitales UI/UX</option><option>Soluciones tecnológicas para negocios</option><option>Presencia y posicionamiento digital</option><option>Automatización y optimización</option><option>Otro / Consulta personalizada</option></select></label>
 <label>Mensaje<textarea name="mensaje" rows="5" required></textarea></label>
-<button class="btn gold" type="submit">Enviar mensaje</button>
+<div class="cact2"><button class="btn gold" type="submit" data-ch="wa">Enviar por WhatsApp</button><button class="btn ghost" type="submit" data-ch="mail">Enviar por correo</button></div>
 <p class="status" id="status" role="status" aria-live="polite"></p>
 </form>
 </div></section>
@@ -234,7 +287,9 @@ CONFIG.social.forEach(function(s){var a=h('a','btn ghost',s.label);a.href=s.url;
 var f=document.getElementById('cform'),st=document.getElementById('status');
 f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f),n=(d.get('nombre')||'').trim(),c=(d.get('correo')||'').trim(),m=(d.get('mensaje')||'').trim();
 if(!n||!/^\S+@\S+\.\S+$/.test(c)||!m){st.textContent='Completa tu nombre, un correo válido y tu mensaje.';return}
-location.href='mailto:'+CONFIG.email+'?subject='+encodeURIComponent('Contacto desde tu portafolio: '+n)+'&body='+encodeURIComponent(m+'\n\n'+n+'\n'+c);
+var sv=f.servicio.value?f.servicio.options[f.servicio.selectedIndex].textContent:'',t=m+'\n\n'+n+(sv?'\n'+sv:'')+'\n'+c;
+if(e.submitter&&e.submitter.dataset.ch==='wa'&&CONFIG.whatsapp){window.open('https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'')+'?text='+encodeURIComponent(t),'_blank','noopener');st.textContent='Se abrió WhatsApp con tu mensaje listo para enviar.';return}
+location.href='mailto:'+CONFIG.email+'?subject='+encodeURIComponent('Contacto desde tu portafolio: '+n)+'&body='+encodeURIComponent(t);
 st.textContent='Se abrió tu aplicación de correo con el mensaje listo para enviar.'});
 })();
 </script>
@@ -274,6 +329,17 @@ var D={
 'Remodelación de Casas y Baños':'Home & Bathroom Remodeling','Sitio web para un negocio de remodelación de casas y baños.':'Website for a home and bathroom remodeling business.',
 'Barbería':'Barber Shop','Sitio web para una barbería.':'Website for a barber shop.',
 'Comercio Electrónico':'E-commerce','Sitio web de tienda en línea (comercio electrónico).':'Online store website (e-commerce).',
+'Proceso':'Process','Preguntas':'FAQ','Ingeniería de Sistemas':'Systems Engineering','Industria 4.0':'Industry 4.0','Diseño y desarrollo web':'Web design and development','Emprendimiento':'Entrepreneurship',
+'Un proceso simple y sin complicaciones':'A simple, no-fuss process','Así trabajamos, desde la primera conversación hasta la entrega.':'How we work, from the first conversation to delivery.',
+'Conversamos':'We talk','Me cuentas tu negocio y qué necesitas lograr.':'You tell me about your business and what you need to achieve.',
+'Diseñamos la solución':'We design the solution','Definimos juntos el alcance y lo que recibirás.':'Together we define the scope and what you will receive.',
+'Construimos y publicamos':'We build and launch','Desarrollo y publico tu sitio o solución.':'I develop and publish your site or solution.',
+'Preguntas frecuentes':'Frequently asked questions','¿Qué necesito para empezar?':'What do I need to get started?','Solo la información básica de tu negocio: qué ofreces, tus datos de contacto y, si lo tienes, tu logo.':'Just the basics about your business: what you offer, your contact details and, if you have one, your logo.',
+'¿Trabajas con negocios de cualquier tipo?':'Do you work with any type of business?','Sí. Mi portafolio incluye construcción, belleza, reparación de teléfonos, barbería y comercio electrónico.':'Yes. My portfolio includes construction, beauty, phone repair, barber shops and e-commerce.',
+'¿Cómo puedo contactarte?':'How can I contact you?','Por WhatsApp, por correo o con el formulario de esta página.':'By WhatsApp, email or the form on this page.',
+'Servicio de interés':'Service of interest','Selecciona un servicio':'Select a service','Otro / Consulta personalizada':'Other / Custom inquiry','Enviar por WhatsApp':'Send via WhatsApp','Enviar por correo':'Send by email','Se abrió WhatsApp con tu mensaje listo para enviar.':'WhatsApp opened with your message ready to send.',
+'Sitios web':'Websites','Soluciones digitales':'Digital solutions','Presencia 24/7':'24/7 presence',
+'Así funciona, en palabras simples':'How it works, in simple words','De lo que tu negocio necesita a soluciones claras.':'From what your business needs to clear solutions.','Tu negocio necesita':'Your business needs','Más visibilidad':'More visibility','Confianza':'Trust','Más clientes':'More customers','Diseño · Desarrollo · Presencia digital':'Design · Development · Digital presence','Lo que recibes':'What you get','Sitio web profesional':'Professional website','Experiencia UI/UX':'UI/UX experience',
 'Visitar sitio':'Visit site','Enlace pendiente':'Link coming soon','Ver más':'View more','Cerrar':'Close','Captura pendiente':'Screenshot coming soon','Descripción completa pendiente.':'Full description coming soon.','Descripción pendiente: negocio y propósito del sitio.':'Description coming soon: business and purpose of the site.'
 };
 var L='es',btn=document.getElementById('lang'),T0=document.title,M=document.querySelector('meta[name=description]'),M0=M.content;
@@ -288,6 +354,43 @@ btn.addEventListener('click',function(){apply(L==='es'?'en':'es')});
 var s=null;try{s=localStorage.getItem('lang')}catch(e){}
 if(!s)s=(navigator.language||'es').slice(0,2)==='en'?'en':'es';
 if(s==='en')apply('en');
+})();
+</script>
+<script>(function(){var w=document.getElementById('wa'),b=document.querySelector('[data-ch=wa]');
+if(CONFIG.whatsapp){w.href='https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'')+'?text='+encodeURIComponent('Hola Jorge, vi tu portafolio y quiero conversar sobre un proyecto.');w.target='_blank';w.rel='noopener noreferrer'}else if(b){b.style.display='none'}})();</script>
+<script>
+/* ====== ANIMACIONES ====== */
+(function(){var c=document.getElementById('orb');if(!c)return;var x=c.getContext('2d'),D=Math.min(devicePixelRatio||1,2),S,R,t=2,ox=0,oy=0,tx=0,ty=0,vis=true,red=matchMedia('(prefers-reduced-motion: reduce)').matches,V=[],A=[],i,w;
+for(i=1;i<18;i++){var la=Math.PI*i/18-Math.PI/2,n=Math.round(36*Math.cos(la))+4;for(var j=0;j<n;j++){var lo=6.2832*j/n;V.push([Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)])}}
+function arc(){A.push({a:V[Math.random()*V.length|0],b:V[Math.random()*V.length|0],p:0,s:.006+Math.random()*.006})}for(i=0;i<5;i++)arc();
+function size(){S=c.clientWidth||300;c.width=c.height=S*D;x.setTransform(D,0,0,D,0,0);R=S*.34}
+function rot(v,y,tl){var X=v[0]*Math.cos(y)+v[2]*Math.sin(y),Z=-v[0]*Math.sin(y)+v[2]*Math.cos(y),Y=v[1]*Math.cos(tl)-Z*Math.sin(tl);Z=v[1]*Math.sin(tl)+Z*Math.cos(tl);return[X,Y,Z]}
+function pr(p){var s=1+p[2]*.12;return[S/2+p[0]*R*s,S/2-p[1]*R*s]}
+function draw(){ox+=(tx-ox)*.05;oy+=(ty-oy)*.05;var y=t*.25+ox,tl=.35+oy;x.clearRect(0,0,S,S);
+var g=x.createRadialGradient(S/2,S/2,R*.2,S/2,S/2,R*1.6);g.addColorStop(0,'rgba(212,175,106,.16)');g.addColorStop(1,'rgba(212,175,106,0)');x.fillStyle=g;x.fillRect(0,0,S,S);
+V.forEach(function(v){var p=rot(v,y,tl),q=pr(p),a=.12+.88*(p[2]+1)/2;x.fillStyle='rgba(240,217,154,'+a*.85+')';x.beginPath();x.arc(q[0],q[1],p[2]>0?1.7:1,0,6.283);x.fill()});
+for(w=A.length;w--;){var r=A[w];r.p+=r.s;if(r.p>1.3){A.splice(w,1);arc();continue}
+for(var k=0;k<14;k++){var u=r.p-k*.018;if(u<0||u>1)continue;var m=[r.a[0]+(r.b[0]-r.a[0])*u,r.a[1]+(r.b[1]-r.a[1])*u,r.a[2]+(r.b[2]-r.a[2])*u],l=Math.hypot(m[0],m[1],m[2])||1,h=1+.28*Math.sin(Math.PI*u);m=[m[0]/l*h,m[1]/l*h,m[2]/l*h];var p=rot(m,y,tl);if(p[2]<-.2)continue;var q=pr(p);x.fillStyle='rgba(255,236,170,'+(1-k/14)+')';x.beginPath();x.arc(q[0],q[1],2.4-k*.12,0,6.283);x.fill()}}
+x.strokeStyle='rgba(212,175,106,.35)';x.lineWidth=1;x.beginPath();for(var a=0;a<=64;a++){var th=a/64*6.2832,pp=rot([Math.cos(th)*1.35,0,Math.sin(th)*1.35],y*.5,tl+.5),qq=pr(pp);a?x.lineTo(qq[0],qq[1]):x.moveTo(qq[0],qq[1])}x.stroke();
+var t2=t*.8,p2=rot([Math.cos(t2)*1.35,0,Math.sin(t2)*1.35],y*.5,tl+.5),q2=pr(p2);x.fillStyle='#f0d99a';x.beginPath();x.arc(q2[0],q2[1],4,0,6.283);x.fill()}
+function frame(){if(vis){t+=.016;draw()}requestAnimationFrame(frame)}
+size();addEventListener('resize',function(){size();if(red)draw()});
+addEventListener('pointermove',function(e){tx=(e.clientX/innerWidth-.5)*.9;ty=(e.clientY/innerHeight-.5)*.5},{passive:true});
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(c);
+if(red)draw();else frame();
+})();
+(function(){var cs=[].slice.call(document.querySelectorAll('.typed [data-es]')),red=matchMedia('(prefers-reduced-motion: reduce)').matches,run=0;
+function go(){var id=++run,lg=document.documentElement.lang==='en'?'en':'es',i=0;cs.forEach(function(p){p.textContent='';p.classList.remove('cur')});
+if(red){cs.forEach(function(p){p.textContent=p.dataset[lg]});return}
+(function next(){if(id!==run||i>=cs.length)return;var p=cs[i++],s=p.dataset[lg],k=0;p.classList.add('cur');
+(function tick(){if(id!==run)return;p.textContent=s.slice(0,++k);if(k<s.length)setTimeout(tick,22);else{p.classList.remove('cur');setTimeout(next,260)}})()})()}
+go();new MutationObserver(go).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+(function(){var cs=[].slice.call(document.querySelectorAll('.grid .cell'));if(!cs.length)return;
+var I=['M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 11a3.5 3.5 0 0 0 1 7z','M4 5h16v5H4zM4 14h16v5H4zM8 7.5h.01M8 16.5h.01','M12 3l9 5-9 5-9-5zM3 13l9 5 9-5','M7 7h10v10H7zM10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4','M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1','M6 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM6 15.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM18 6.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM6 8.5v7M18 11.5V12a4 4 0 0 1-4 4H8.5'];
+cs.forEach(function(c,i){c.insertAdjacentHTML('afterbegin',`<svg viewBox='0 0 24 24' aria-hidden='true'><path pathLength='100' d='${I[i%I.length]}'/></svg>`)});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var k=0;function step(){cs.forEach(function(c){c.classList.remove('on')});cs[k++%cs.length].classList.add('on')}step();setInterval(function(){if(!document.hidden)step()},1300);
 })();
 </script>
 </body>
