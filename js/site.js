@@ -1,5 +1,5 @@
 /* ====== ADMINISTRA TU SITIO AQUÍ ====== */
-var CONFIG={email:'jorgebau.bak@gmail.com',whatsapp:'',social:[]};
+var CONFIG={email:'jorgebau.bak@gmail.com',whatsapp:'50378767457',social:[]};
 /* whatsapp: número con código de país, ej. '50300000000'. social: [{label:'LinkedIn',url:'https://...'}] */
 var PROJECTS=[
 {name:'Construcción y Remodelaciones',summary:'Sitio web para un negocio de construcción y remodelaciones en general.',details:'',tech:[],features:[],image:'',url:''},
@@ -44,7 +44,7 @@ f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f)
 if(!n||!/^\S+@\S+\.\S+$/.test(c)||!m){st.textContent='Completa tu nombre, un correo válido y tu mensaje.';return}
 var sv=f.servicio.value?f.servicio.options[f.servicio.selectedIndex].textContent:'',t=m+'\n\n'+n+(sv?'\n'+sv:'')+'\n'+c;
 if(e.submitter&&e.submitter.dataset.ch==='wa'&&CONFIG.whatsapp){window.open('https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'')+'?text='+encodeURIComponent(t),'_blank','noopener');st.textContent='Se abrió WhatsApp con tu mensaje listo para enviar.';return}
-location.href='mailto:'+CONFIG.email+'?subject='+encodeURIComponent('Contacto desde tu portafolio: '+n)+'&body='+encodeURIComponent(t);
+location.href='mailto:'+CONFIG.email+'?subject='+encodeURIComponent('Contacto desde tu portafolio: '+n)+'&reply-to='+encodeURIComponent(c)+'&body='+encodeURIComponent(t);
 st.textContent='Se abrió tu aplicación de correo con el mensaje listo para enviar.'});
 })();
 
@@ -52,13 +52,14 @@ st.textContent='Se abrió tu aplicación de correo con el mensaje listo para env
 (function(){
 var D={
 'Proyectos':'Projects','Servicios':'Services','Enfoque':'Approach','Colaboremos':'Let’s collaborate',
-'Ingeniero en Sistemas · Especialista en Industria 4.0 · Emprendedor':'Systems Engineer · Industry 4.0 Specialist · Entrepreneur',
+'Ingeniero en Sistemas · Especialista en Industria 4.0 · Emprendedor':'Systems Engineer · Industry 4.0 Specialist · Entrepreneur','Desarrollo web · Aplicaciones · Plataformas digitales':'Web development · Applications · Digital platforms',
 '+1,000 personas satisfechas':'+1,000 satisfied people','y nuevas personas que continúan confiando en nuestros servicios.':'and new people who keep trusting our services.',
 'Trabajemos juntos':'Work with me','Ver mi presencia':'See my presence',
 'personas satisfechas con nuestros servicios':'people satisfied with our services','marca disponible todo el día, todos los días':'a brand available all day, every day','accesible desde cualquier país, sin límites geográficos':'accessible from any country, with no geographic limits',
 'Una marca que no cierra.':'A brand that never closes.',
-'Una marca en Internet trabaja mientras duermes. Cualquier persona, en cualquier parte del mundo y a cualquier hora, puede encontrarme, conocer mi trabajo y contactarme.':'A brand on the Internet works while you sleep. Anyone, anywhere in the world and at any hour, can find me, learn about my work and get in touch.',
-'Esa presencia permanente da visibilidad constante, llega a nuevas audiencias y acelera que más personas me conozcan.':'That permanent presence brings constant visibility, reaches new audiences and helps more people get to know me faster.',
+'Tu sitio mantiene tus servicios y tus datos de contacto disponibles incluso fuera de tu horario de atención.':'Your site keeps your services and contact details available, even outside your business hours.',
+'Así, las personas pueden conocerte y dar el primer paso cuando les resulte conveniente.':'That lets people learn about your work and take the first step when it suits them.',
+'Encuentra':'Discover','Descubre':'Explore','Contacta':'Get in touch',
 'Trabajos seleccionados':'Selected work','Seis sitios web desarrollados para negocios reales. Cada uno nació de un objetivo concreto: que el negocio se vea mejor y venda más.':'Six websites built for real businesses. Each one started from a concrete goal: to make the business look better and sell more.',
 'Servicios y soluciones tecnológicas':'Services and technology solutions','Ayudo a empresas, emprendedores y marcas a fortalecer su presencia digital con soluciones pensadas para generar confianza y resultados.':'I help companies, entrepreneurs and brands strengthen their digital presence with solutions designed to build trust and deliver results.',
 'Desarrollo y diseño web':'Web design and development','Páginas rápidas, claras y construidas a la medida de tu negocio.':'Fast, clear pages built to fit your business.',
@@ -67,11 +68,11 @@ var D={
 'Soluciones tecnológicas para negocios':'Technology solutions for business','Tecnología aplicada a resolver los problemas reales de tu operación.':'Technology applied to solving the real problems in your operation.',
 'Presencia y posicionamiento digital':'Digital presence and positioning','Visibilidad en buscadores y canales digitales para que te encuentren.':'Visibility on search engines and digital channels so people can find you.',
 'Automatización y optimización':'Automation and optimization','Procesos digitales más ágiles que ahorran tiempo y reducen errores.':'Leaner digital processes that save time and reduce errors.',
-'No construyo solo páginas web. Construyo soluciones digitales que dan visibilidad, proyectan confianza y conectan a los negocios con sus clientes.':'I don’t just build web pages. I build digital solutions that give businesses visibility, project trust and connect them with their customers.',
+'Diseño y desarrollo sitios web, aplicaciones y plataformas digitales que ayudan a los negocios a explicar lo que ofrecen y conectar con sus clientes.':'I design and build websites, applications and digital platforms that help businesses explain what they offer and connect with their customers.',
 'Mi enfoque':'My approach',
-'Creo que la tecnología es una herramienta para que las personas y los negocios crezcan, no un fin en sí misma. Mi formación en sistemas y en Industria 4.0 me permite mirar cada proyecto como un sistema completo: objetivo, usuario y resultado.':'I believe technology is a tool for people and businesses to grow, not an end in itself. My background in systems and Industry 4.0 lets me see each project as a complete system: goal, user and result.',
-'Como emprendedor entiendo lo que está en juego: cada sitio debe ayudar a vender, a generar confianza y a estar disponible para quien lo busque, a cualquier hora.':'As an entrepreneur I understand what is at stake: every site must help sell, build trust and be available to anyone looking for it, at any hour.',
-'Ecosistemas que impulsan mi trabajo':'Ecosystems that drive my work','Plataformas y tecnologías que sigo, uso y que representan mi visión: ingeniería de sistemas aplicada a la industria conectada.':'Platforms and technologies I follow and use, and that represent my vision: systems engineering applied to connected industry.',
+'Empiezo por entender qué necesita el negocio y quién va a usar la solución. Después diseño, desarrollo y ajusto cada detalle para que sea clara, rápida y fácil de usar.':'I start by understanding what the business needs and who will use the solution. Then I design, build and refine each detail so it is clear, fast and easy to use.',
+'Trabajo en sitios web, aplicaciones y plataformas según el objetivo del proyecto. Mantengo lo que aporta valor y simplifico lo que distrae.':'I work on websites, applications and platforms according to each project’s goal. I keep what adds value and simplify what gets in the way.',
+'Herramientas y plataformas':'Tools and platforms','Tecnologías que sigo por su papel en la nube, el desarrollo y la industria conectada.':'Technologies I follow for their role in cloud, software development and connected industry.',
 'Nube e inteligencia artificial':'Cloud and artificial intelligence','Infraestructura escalable':'Scalable infrastructure','Plataforma empresarial':'Enterprise platform','Computación acelerada':'Accelerated computing','Automatización industrial':'Industrial automation','Desarrollo colaborativo':'Collaborative development',
 'Conversemos sobre tu próximo proyecto.':'Let’s talk about your next project.','Cuéntame tu idea. Estoy abierto a nuevos proyectos, colaboraciones y alianzas con empresas, marcas y emprendedores.':'Tell me your idea. I’m open to new projects, collaborations and partnerships with companies, brands and entrepreneurs.',
 'Nombre':'Name','Correo electrónico':'Email','Mensaje':'Message','Enviar mensaje':'Send message',
@@ -83,7 +84,7 @@ var D={
 'Remodelación de Casas y Baños':'Home & Bathroom Remodeling','Sitio web para un negocio de remodelación de casas y baños.':'Website for a home and bathroom remodeling business.',
 'Barbería':'Barber Shop','Sitio web para una barbería.':'Website for a barber shop.',
 'Comercio Electrónico':'E-commerce','Sitio web de tienda en línea (comercio electrónico).':'Online store website (e-commerce).',
-'Proceso':'Process','Preguntas':'FAQ','Ingeniería de Sistemas':'Systems Engineering','Industria 4.0':'Industry 4.0','Diseño y desarrollo web':'Web design and development','Emprendimiento':'Entrepreneurship',
+'Proceso':'Process','Preguntas':'FAQ','Ingeniería de Sistemas':'Systems Engineering','Industria 4.0':'Industry 4.0','Diseño y desarrollo web':'Web design and development','Emprendimiento':'Entrepreneurship','Desarrollo web':'Web development','Aplicaciones móviles':'Mobile applications','Aplicaciones de escritorio':'Desktop applications','Plataformas robustas':'Robust platforms',
 'Un proceso simple y sin complicaciones':'A simple, no-fuss process','Así trabajamos, desde la primera conversación hasta la entrega.':'How we work, from the first conversation to delivery.',
 'Conversamos':'We talk','Me cuentas tu negocio y qué necesitas lograr.':'You tell me about your business and what you need to achieve.',
 'Diseñamos la solución':'We design the solution','Definimos juntos el alcance y lo que recibirás.':'Together we define the scope and what you will receive.',
@@ -91,19 +92,19 @@ var D={
 'Preguntas frecuentes':'Frequently asked questions','¿Qué necesito para empezar?':'What do I need to get started?','Solo la información básica de tu negocio: qué ofreces, tus datos de contacto y, si lo tienes, tu logo.':'Just the basics about your business: what you offer, your contact details and, if you have one, your logo.',
 '¿Trabajas con negocios de cualquier tipo?':'Do you work with any type of business?','Sí. Mi portafolio incluye construcción, belleza, reparación de teléfonos, barbería y comercio electrónico.':'Yes. My portfolio includes construction, beauty, phone repair, barber shops and e-commerce.',
 '¿Cómo puedo contactarte?':'How can I contact you?','Por WhatsApp, por correo o con el formulario de esta página.':'By WhatsApp, email or the form on this page.',
-'Servicio de interés':'Service of interest','Selecciona un servicio':'Select a service','Otro / Consulta personalizada':'Other / Custom inquiry','Enviar por WhatsApp':'Send via WhatsApp','Enviar por correo':'Send by email','Se abrió WhatsApp con tu mensaje listo para enviar.':'WhatsApp opened with your message ready to send.',
+'Servicio de interés':'Service of interest','Selecciona un servicio':'Select a service','Otro / Consulta personalizada':'Other / Custom inquiry','Enviar por WhatsApp':'Send via WhatsApp','Contactar por WhatsApp':'Contact via WhatsApp','Enviar por correo':'Send by email','Se abrió WhatsApp con tu mensaje listo para enviar.':'WhatsApp opened with your message ready to send.',
 'Sitios web':'Websites','Soluciones digitales':'Digital solutions','Presencia 24/7':'24/7 presence',
 'Así funciona, en palabras simples':'How it works, in simple words','De lo que tu negocio necesita a soluciones claras.':'From what your business needs to clear solutions.','Tu negocio necesita':'Your business needs','Más visibilidad':'More visibility','Confianza':'Trust','Más clientes':'More customers','Diseño · Desarrollo · Presencia digital':'Design · Development · Digital presence','Lo que recibes':'What you get','Sitio web profesional':'Professional website','Experiencia UI/UX':'UI/UX experience',
 'Visitar sitio':'Visit site','Enlace pendiente':'Link coming soon','Ver más':'View more','Cerrar':'Close','Captura pendiente':'Screenshot coming soon','Descripción completa pendiente.':'Full description coming soon.','Descripción pendiente: negocio y propósito del sitio.':'Description coming soon: business and purpose of the site.'
 };
 var L='es',btn=document.getElementById('lang'),T0=document.title,M=document.querySelector('meta[name=description]'),M0=M.content;
-var T1='Jorge Bautista · Systems Engineer & Entrepreneur',M1='Jorge Bautista: systems engineer, Industry 4.0 specialist and entrepreneur. Website design and development, digital solutions and Internet presence for companies and brands.';
+var T1='Jorge Bautista · Web development and digital solutions',M1='Websites, applications and digital platforms for businesses. Clear, fast and easy-to-use digital solutions.';
 function set(n){var v=n.nodeValue,t=v.trim();if(!t)return;if(n.__es===undefined){if(D[t]===undefined)return;n.__es=t}
 var m=v.match(/^(\s*)[\s\S]*?(\s*)$/);n.nodeValue=m[1]+(L==='en'?D[n.__es]:n.__es)+m[2]}
 function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),n,a=[];while(n=w.nextNode())a.push(n);a.forEach(set)}
 var obs=new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(a){if(a.nodeType===3)set(a);else if(a.nodeType===1)walk(a)})});obs.takeRecords()});
 obs.observe(document.body,{childList:true,subtree:true});
-function apply(l){L=l;document.documentElement.lang=l;document.title=l==='en'?T1:T0;M.content=l==='en'?M1:M0;btn.textContent=l==='en'?'ES':'EN';walk(document.body);obs.takeRecords();try{localStorage.setItem('lang',l)}catch(e){}}
+function apply(l){L=l;document.documentElement.lang=l;document.title=l==='en'?T1:T0;M.content=l==='en'?M1:M0;btn.textContent=l==='en'?'ES':'EN';var skills=document.querySelector('.skills-marquee');if(skills)skills.setAttribute('aria-label',l==='en'?'Areas of work':'Áreas de trabajo');walk(document.body);obs.takeRecords();try{localStorage.setItem('lang',l)}catch(e){}}
 btn.addEventListener('click',function(){apply(L==='es'?'en':'es')});
 var s=null;try{s=localStorage.getItem('lang')}catch(e){}
 if(!s)s=(navigator.language||'es').slice(0,2)==='en'?'en':'es';
@@ -111,7 +112,7 @@ if(s==='en')apply('en');
 })();
 
 (function(){var w=document.getElementById('wa'),b=document.querySelector('[data-ch=wa]');
-if(CONFIG.whatsapp){w.href='https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'')+'?text='+encodeURIComponent('Hola Jorge, vi tu portafolio y quiero conversar sobre un proyecto.');w.target='_blank';w.rel='noopener noreferrer'}else if(b){b.style.display='none'}})();
+if(CONFIG.whatsapp){w.href='https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'')+'?text='+encodeURIComponent('Hola Jorge, vi tu portafolio y quiero conversar sobre un proyecto.');w.target='_blank';w.rel='noopener noreferrer'}else{w.style.display='none';if(b)b.style.display='none'}})();
 
 /* Mobile navigation, scroll reveals and lightweight pointer details */
 (function(){
