@@ -37,7 +37,6 @@ var a=h('div','cact');a.appendChild(visit(p,'main'));var m=h('button','sm','Ver 
 c.appendChild(th);c.appendChild(b);box.appendChild(c)});
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 var ch=document.getElementById('channels');
-if(CONFIG.whatsapp){var w=h('a','btn gold','Escribir por WhatsApp');w.href='https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'');w.target='_blank';w.rel='noopener noreferrer';ch.appendChild(w)}
 CONFIG.social.forEach(function(s){var a=h('a','btn ghost',s.label);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';ch.appendChild(a)});
 var f=document.getElementById('cform'),st=document.getElementById('status');
 f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f),n=(d.get('nombre')||'').trim(),c=(d.get('correo')||'').trim(),m=(d.get('mensaje')||'').trim();
@@ -70,6 +69,9 @@ var D={
 'Automatización y optimización':'Automation and optimization','Procesos digitales más ágiles que ahorran tiempo y reducen errores.':'Leaner digital processes that save time and reduce errors.',
 'Diseño y desarrollo sitios web, aplicaciones y plataformas digitales que ayudan a los negocios a explicar lo que ofrecen y conectar con sus clientes.':'I design and build websites, applications and digital platforms that help businesses explain what they offer and connect with their customers.',
 'Mi enfoque':'My approach',
+'Desarrollo soluciones digitales claras y fáciles de usar para necesidades reales de cada negocio.':'I build clear, easy-to-use digital solutions for real business needs.',
+'Entiendo el objetivo, diseño la experiencia y desarrollo lo necesario para resolverlo de forma simple y confiable.':'I understand the goal, design the experience and build what is needed to solve it simply and reliably.',
+'Desarrollo web':'Web development','Aplicaciones móviles':'Mobile applications','Aplicaciones de escritorio':'Desktop applications','Plataformas robustas':'Robust platforms',
 'Empiezo por entender qué necesita el negocio y quién va a usar la solución. Después diseño, desarrollo y ajusto cada detalle para que sea clara, rápida y fácil de usar.':'I start by understanding what the business needs and who will use the solution. Then I design, build and refine each detail so it is clear, fast and easy to use.',
 'Trabajo en sitios web, aplicaciones y plataformas según el objetivo del proyecto. Mantengo lo que aporta valor y simplifico lo que distrae.':'I work on websites, applications and platforms according to each project’s goal. I keep what adds value and simplify what gets in the way.',
 'Herramientas y plataformas':'Tools and platforms','Tecnologías que sigo por su papel en la nube, el desarrollo y la industria conectada.':'Technologies I follow for their role in cloud, software development and connected industry.',
@@ -93,7 +95,7 @@ var D={
 '¿Trabajas con negocios de cualquier tipo?':'Do you work with any type of business?','Sí. Mi portafolio incluye construcción, belleza, reparación de teléfonos, barbería y comercio electrónico.':'Yes. My portfolio includes construction, beauty, phone repair, barber shops and e-commerce.',
 '¿Cómo puedo contactarte?':'How can I contact you?','Por WhatsApp, por correo o con el formulario de esta página.':'By WhatsApp, email or the form on this page.',
 'Servicio de interés':'Service of interest','Selecciona un servicio':'Select a service','Otro / Consulta personalizada':'Other / Custom inquiry','Enviar por WhatsApp':'Send via WhatsApp','Contactar por WhatsApp':'Contact via WhatsApp','Enviar por correo':'Send by email','Se abrió WhatsApp con tu mensaje listo para enviar.':'WhatsApp opened with your message ready to send.',
-'Sitios web':'Websites','Soluciones digitales':'Digital solutions','Presencia 24/7':'24/7 presence',
+'Sitios web':'Websites','Soluciones digitales':'Digital solutions','Presencia 24/7':'24/7 presence','Siempre disponible':'Always available',
 'Así funciona, en palabras simples':'How it works, in simple words','De lo que tu negocio necesita a soluciones claras.':'From what your business needs to clear solutions.','Tu negocio necesita':'Your business needs','Más visibilidad':'More visibility','Confianza':'Trust','Más clientes':'More customers','Diseño · Desarrollo · Presencia digital':'Design · Development · Digital presence','Lo que recibes':'What you get','Sitio web profesional':'Professional website','Experiencia UI/UX':'UI/UX experience',
 'Visitar sitio':'Visit site','Enlace pendiente':'Link coming soon','Ver más':'View more','Cerrar':'Close','Captura pendiente':'Screenshot coming soon','Descripción completa pendiente.':'Full description coming soon.','Descripción pendiente: negocio y propósito del sitio.':'Description coming soon: business and purpose of the site.'
 };
@@ -104,15 +106,12 @@ var m=v.match(/^(\s*)[\s\S]*?(\s*)$/);n.nodeValue=m[1]+(L==='en'?D[n.__es]:n.__e
 function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),n,a=[];while(n=w.nextNode())a.push(n);a.forEach(set)}
 var obs=new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(a){if(a.nodeType===3)set(a);else if(a.nodeType===1)walk(a)})});obs.takeRecords()});
 obs.observe(document.body,{childList:true,subtree:true});
-function apply(l){L=l;document.documentElement.lang=l;document.title=l==='en'?T1:T0;M.content=l==='en'?M1:M0;btn.textContent=l==='en'?'ES':'EN';var skills=document.querySelector('.skills-marquee');if(skills)skills.setAttribute('aria-label',l==='en'?'Areas of work':'Áreas de trabajo');walk(document.body);obs.takeRecords();try{localStorage.setItem('lang',l)}catch(e){}}
+function apply(l){L=l;document.documentElement.lang=l;document.title=l==='en'?T1:T0;M.content=l==='en'?M1:M0;btn.textContent=l==='en'?'ES':'EN';var skills=document.querySelector('.skills-list');if(skills)skills.setAttribute('aria-label',l==='en'?'Areas of work':'Áreas de trabajo');walk(document.body);obs.takeRecords();try{localStorage.setItem('lang',l)}catch(e){}}
 btn.addEventListener('click',function(){apply(L==='es'?'en':'es')});
 var s=null;try{s=localStorage.getItem('lang')}catch(e){}
 if(!s)s=(navigator.language||'es').slice(0,2)==='en'?'en':'es';
 if(s==='en')apply('en');
 })();
-
-(function(){var w=document.getElementById('wa'),b=document.querySelector('[data-ch=wa]');
-if(CONFIG.whatsapp){w.href='https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'')+'?text='+encodeURIComponent('Hola Jorge, vi tu portafolio y quiero conversar sobre un proyecto.');w.target='_blank';w.rel='noopener noreferrer'}else{w.style.display='none';if(b)b.style.display='none'}})();
 
 /* Mobile navigation, scroll reveals and lightweight pointer details */
 (function(){
@@ -130,3 +129,4 @@ if(CONFIG.whatsapp){w.href='https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'')+'?
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()});
   document.addEventListener('pointerdown',function(e){if(!links.contains(e.target)&&!toggle.contains(e.target))closeMenu()});
 })();
+
