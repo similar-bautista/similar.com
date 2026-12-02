@@ -17,7 +17,6 @@ requestAnimationFrame(frame)}
 addEventListener('pointermove',function(e){m.x=e.clientX;m.y=e.clientY;g.style.setProperty('--x',m.x+'px');g.style.setProperty('--y',m.y+'px')},{passive:true});
 addEventListener('pointerleave',function(){m.x=m.y=-999});
 addEventListener('resize',size);size();frame();
-var k=document.querySelector('.clock');for(var h=0;h<24;h++){var e=document.createElement('i');e.style.animationDelay=(h*.15)+'s';k.appendChild(e)}
 })();
 
 /* ====== ANIMACIONES ====== */
@@ -73,3 +72,4 @@ var k=0;function step(){cs.forEach(function(c){c.classList.remove('on')});cs[k++
     el.addEventListener('pointerleave',function(){el.style.removeProperty('--mx');el.style.removeProperty('--my')},{passive:true});
   });
 })();
+
