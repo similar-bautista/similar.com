@@ -35,8 +35,6 @@ h1{font:500 clamp(3.4rem,11vw,8.5rem)/.92 var(--serif);margin:0 0 36px;letter-sp
 .always h2,.collab h2,.contact h2{font:500 clamp(2.2rem,5vw,3.8rem)/1.05 var(--serif);margin:0 0 24px;letter-spacing:-.01em}
 .always p{max-width:62ch;color:var(--mute);margin:0 0 16px}
 .clock{margin-top:0}
-.clock i{width:22px;height:34px;border:1px solid var(--line);border-radius:4px;background:rgba(212,175,106,.18);animation:pulse 3.6s ease-in-out infinite}
-@keyframes pulse{50%{background:rgba(212,175,106,.04)}}
 .collab{padding:48px 0 104px}
 .collab p.sub{color:var(--mute);max-width:58ch;margin:0 0 44px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
@@ -165,15 +163,15 @@ header nav{position:relative}
   .wrap{padding-inline:22px}
   .nav-links{left:auto;width:min(100%,390px)}
   .nav-r .cta{font-size:.82rem;padding:9px 13px;white-space:nowrap}
-  .hero{padding-top:14px}
-  .hero-grid{min-height:clamp(660px,94svh,820px);padding:64px 0 50px}
-  .hero-r{width:min(108vw,570px);opacity:.56;top:43%}
-  .hero-l .roles{font-size:.78rem;max-width:31ch;margin-bottom:24px;line-height:1.55}
-  .hero-l h1{font-size:clamp(3.7rem,15vw,5.3rem);margin-bottom:24px}
-  .hero-l .lead{max-width:23ch;margin:0 auto 30px;font-size:clamp(1.45rem,5.4vw,1.85rem)}
-  .hero-l .btns{width:100%;max-width:420px;margin-inline:auto;display:grid;grid-template-columns:1fr}
+  .hero{padding-top:0;padding-bottom:20px;min-height:auto}
+  .hero-grid{min-height:clamp(560px,calc(100svh - 106px),700px);padding:28px 0 34px}
+  .hero-r{width:min(112vw,600px);opacity:.66;top:48%}
+  .hero-l .roles{font-size:.76rem;max-width:31ch;margin-bottom:18px;line-height:1.45}
+  .hero-l h1{font-size:clamp(3.5rem,14vw,5rem);margin-bottom:18px}
+  .hero-l .lead{max-width:23ch;margin:0 auto 22px;font-size:clamp(1.35rem,5vw,1.7rem)}
+  .hero-l .btns{width:100%;max-width:400px;margin-inline:auto;display:grid;grid-template-columns:1fr}
   .hero-l .btns .btn{width:100%;text-align:center;padding:15px 18px}
-  .typed{grid-template-columns:1fr;gap:12px;margin-top:0}
+  .typed{grid-template-columns:1fr;gap:12px;margin-top:8px}
   .tcard{padding:19px 20px}
   .tcard p{min-height:0}
   .always{padding:68px 0}
